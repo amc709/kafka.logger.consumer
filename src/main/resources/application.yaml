@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: kafka.logger.consumer
+  kafka:
+    consumer:
+      bootstrap-servers: localhost:9092
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+      group-id: user-group
+      auto-offset-reset: earliest
+    
+server:
+  port: 8072
